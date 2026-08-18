@@ -75,7 +75,7 @@ The application performs banking operations directly on a MySQL database using p
                     │    MySQL Database   │
                     │      bank_db        │
                     └─────────────────────┘
----
+                    
 
 ## 🗄️ Database Design
 
